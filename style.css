@@ -1,0 +1,34 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  background: #f0f8e8;
+  font-family: sans-serif;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #3a7d44;
+  margin-bottom: 2rem;
+}
+
+.creature {
+  font-size: 8rem;
+  cursor: pointer;
+  position: relative;
+}
+
+.butterfly {
+  display: none;
+}
+
+.creature:hover .caterpillar {
+  display: none;
+}
+
+.creature:hover .butterfly {
+  display: inline;
+}
